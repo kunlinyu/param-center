@@ -1,0 +1,42 @@
+version: 1
+slots:
+  - id: rd
+    role: 研发总监
+    parent: hrd
+    depth: 1
+    resident: true
+  - id: pm
+    role: 项目经理
+    parent: hrd
+    depth: 1
+    resident: true
+  - id: prd
+    role: 产品经理
+    parent: hrd
+    depth: 1
+    resident: true
+  - id: compliance
+    role: 规范检察员
+    parent: hrd
+    depth: 1
+    resident: true
+  - id: hr
+    role: HR
+    parent: hrd
+    depth: 1
+    resident: true
+  - id: arch
+    role: 架构师
+    parent: rd
+    depth: 2
+    resident: true
+  - id: verify
+    role: 校验者
+    parent: rd
+    depth: 2
+    resident: true
+  - id: tester
+    role: 运行测试员
+    parent: rd
+    depth: 2
+    resident: true
