@@ -1,30 +1,32 @@
 # param-center
 
-A small, embeddable **parameter center** for C++17 applications: one in-process place for modules to declare, read, and update parameters, with change notifications and defaults.
+一个面向 C++17 应用的小型、可嵌入的**参数中心**：提供进程内的统一入口，让各模块能够声明、读取和更新参数，并支持变更通知与默认值。
 
-> **Early development.** Requirements, API shape, and edge-case behavior are intentionally not fixed yet and will be shaped through Issues and design discussions. The notes below are a starting point, not a final specification.
+> **实验性项目。** 本项目使用 agent-org 开发，是用于在真实项目中验证 agent-org 的实验性质项目。
+>
+> **早期开发阶段。** 需求、API 形态和边界行为尚未最终确定，将通过 Issue 与设计讨论逐步形成。以下说明只是起点，并非最终规格。
 
-## Idea
+## 构想
 
-Applications often accumulate scattered configuration getters and module-specific settings. `param-center` aims to provide a small, reusable library that gives parameters a single home:
+应用程序经常会积累分散的配置读取函数和模块专属设置。`param-center` 旨在提供一个轻量、可复用的库，为参数提供统一的管理入口：
 
-- register parameters with defaults and optional validation;
-- read and update typed values safely;
-- reset values to their defaults;
-- observe meaningful value changes;
-- inspect a snapshot of current parameters for diagnostics.
+- 注册参数，可设置默认值和可选校验；
+- 安全地读取和更新带类型的值；
+- 将参数重置为默认值；
+- 观察有意义的取值变化；
+- 检查当前参数的快照，用于诊断。
 
-## Initial direction
+## 初始方向
 
-- C++17, header-only, no third-party dependencies.
-- CMake-based build and self-contained unit tests.
-- No file I/O, network access, CLI, GUI, or thread-safety requirements in the first iteration.
-- Concrete parameter types, interfaces, validation rules, notification semantics, and edge cases will be decided during requirements analysis.
+- 使用 C++17，仅头文件，无第三方依赖。
+- 基于 CMake 构建，并提供自包含的单元测试。
+- 第一版不包含文件 I/O、网络访问、CLI 和 GUI，也不对线程安全提出要求。
+- 具体参数类型、接口、校验规则、通知语义以及边界情况将在需求分析过程中确定。
 
-## Contributing
+## 参与贡献
 
-Use Issues to propose use cases, requirements, or design questions. Please include a small usage example when suggesting an API.
+请通过 Issue 提出使用场景、需求或设计问题。建议 API 时，请附上一个简短的使用示例。
 
-## License
+## 许可证
 
 [MIT](LICENSE)
